@@ -53,7 +53,6 @@ body {
     width: 500px;
     position: relative;
     transition: 0.4s ease;
-    background-color: red;
 }
 
 .boxes.big {
